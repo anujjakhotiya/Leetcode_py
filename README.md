@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0027-remove-element) |
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
 | [0496-next-greater-element-i](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0496-next-greater-element-i) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0027-remove-element) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0345-reverse-vowels-of-a-string) |
 ## Tree
