@@ -13,12 +13,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0496-next-greater-element-i) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1672-richest-customer-wealth](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1672-richest-customer-wealth) |
+| [1920-build-array-from-permutation](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1920-build-array-from-permutation) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/anujjakhotiya/Leetcode_py/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [3693-climbing-stairs-ii](https://github.com/anujjakhotiya/Leetcode_py/tree/master/3693-climbing-stairs-ii) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/anujjakhotiya/Leetcode_py/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Simulation
 |  |
 | ------- |
+| [1920-build-array-from-permutation](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1920-build-array-from-permutation) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/anujjakhotiya/Leetcode_py/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 ## String
 |  |
