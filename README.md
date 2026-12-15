@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0027-remove-element) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0443-string-compression) |
+| [0876-middle-of-the-linked-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0876-middle-of-the-linked-list) |
 ## Tree
 |  |
 | ------- |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0876-middle-of-the-linked-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
