@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0169-majority-element) |
 | [0496-next-greater-element-i](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0904-fruit-into-baskets) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0027-remove-element) |
+| [0160-intersection-of-two-linked-lists](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0160-intersection-of-two-linked-lists) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0876-middle-of-the-linked-list) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
