@@ -166,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
