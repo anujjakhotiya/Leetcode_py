@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1920-build-array-from-permutation) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/anujjakhotiya/Leetcode_py/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 ## String
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0014-longest-common-prefix) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0443-string-compression) |
+| [0844-backspace-string-compare](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0496-next-greater-element-i) |
+| [0844-backspace-string-compare](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -85,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0234-palindrome-linked-list) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0443-string-compression) |
+| [0844-backspace-string-compare](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0876-middle-of-the-linked-list) |
 ## Tree
 |  |
