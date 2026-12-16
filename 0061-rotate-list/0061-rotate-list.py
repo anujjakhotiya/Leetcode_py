@@ -1,0 +1,28 @@
+class Solution:
+    def rotateRight(self, head, k):
+        if head is None or head.next is None:
+            return head
+
+        temp = head
+        count = 1
+
+        while temp.next:
+            count += 1
+            temp = temp.next
+        k = k % count
+        pos = count - k
+        if k == 0:
+            return head
+
+        temp.next = head
+        temp = head
+
+
+
+        for i in range(pos - 1):
+            temp = temp.next
+
+        head = temp.next
+        temp.next = None
+
+        return head
