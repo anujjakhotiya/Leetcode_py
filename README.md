@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
 | [0496-next-greater-element-i](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0503-next-greater-element-ii) |
 | [0904-fruit-into-baskets](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0904-fruit-into-baskets) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0503-next-greater-element-ii) |
 | [0844-backspace-string-compare](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1021-remove-outermost-parentheses) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0503-next-greater-element-ii) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Hash Table
 |  |
