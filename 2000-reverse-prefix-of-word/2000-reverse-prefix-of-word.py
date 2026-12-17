@@ -1,7 +1,15 @@
-class Solution:
-    def reversePrefix(self, word: str, ch: str) -> str:
-        for i in range(len(word)):
-            if word[i] == ch:
-                return word[:i+1][::-1] + word[i+1:]
-
-        return word
+class Solution(object):
+    def reversePrefix(self, word, ch):
+        if ch not in word:
+            return word
+        stack = []
+        i = 0
+        while i < len(word):
+            stack.append(word[i])
+            i += 1
+            if word[i-1] == ch:
+                break
+        result = ""
+        while stack:
+            result += stack.pop()
+        return result + word[i:]
