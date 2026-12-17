@@ -1,14 +1,15 @@
 class Solution:
-    def removeOuterParentheses(self, s):
-        ans = []
-        depth = 0
+    def removeOuterParentheses(self, s: str) -> str:
+        stack=[]
+        l=[]
         for ch in s:
-            if ch == "(":
-                if depth > 0:
-                    ans.append(ch)
-                depth += 1
+            if ch=="(":
+                if len(stack)>0:
+                    l.append(ch)
+
+                stack.append(ch)
             else:
-                depth -= 1
-                if depth > 0:
-                    ans.append(ch)
-        return "".join(ans)
+                stack.pop()
+                if len(stack)>0:
+                    l.append(ch)
+        return "".join(l)
