@@ -1,9 +1,9 @@
-class Solution(object):
-    def removeDuplicates(self, s):
-        stack = []
+class Solution:
+    def removeDuplicates(self, s: str) -> str:
+        stack=[]
         for ch in s:
-            if stack and stack[-1] == ch:
+            if stack and stack[-1]==ch:
                 stack.pop()
-            else:
-                stack.append(ch)
+                continue
+            stack.append(ch)
         return "".join(stack)
