@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0102-binary-tree-level-order-traversal) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0199-binary-tree-right-side-view) |
+| [0404-sum-of-left-leaves](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
+| [0404-sum-of-left-leaves](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0102-binary-tree-level-order-traversal) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0199-binary-tree-right-side-view) |
+| [0404-sum-of-left-leaves](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
+| [0404-sum-of-left-leaves](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0404-sum-of-left-leaves) |
 ## Math
 |  |
 | ------- |
