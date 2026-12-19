@@ -16,4 +16,4 @@ class Solution:
             height(node.right, level + 1)
             height(node.left, level + 1)
         height(root, 0)
-        return res  
+        return res
