@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0543-diameter-of-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0404-sum-of-left-leaves) |
+| [1971-find-if-path-exists-in-graph](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1971-find-if-path-exists-in-graph) |
 ## Math
 |  |
 | ------- |
@@ -166,11 +168,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1791-find-center-of-star-graph) |
+| [1971-find-if-path-exists-in-graph](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1971-find-if-path-exists-in-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/anujjakhotiya/Leetcode_py/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
+| [1971-find-if-path-exists-in-graph](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
 | ------- |
