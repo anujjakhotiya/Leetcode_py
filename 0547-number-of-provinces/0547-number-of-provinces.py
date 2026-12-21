@@ -1,15 +1,23 @@
 class Solution:
-    def findCircleNum(self, isConnected):
+    def findCircleNum(self, isConnected: List[List[int]]) -> int:
         n = len(isConnected)
+        adjlist = [[]*n for i in range(n)]
+        for i in range(len(isConnected)):
+            for j in range(len(isConnected[0])):
+                if isConnected[i][j]==1:
+                    adjlist[i].append(j)
+                    adjlist[j].append(i)
         visited = [False] * n
         count = 0
-        def dfs(node):
-            visited[node] = True
-            for nei in range(n):
-                if isConnected[node][nei] == 1 and not visited[nei]:
-                    dfs(nei)
         for i in range(n):
             if not visited[i]:
-                dfs(i)
-                count += 1
+                self.dfs(i,adjlist,visited)
+                count+=1
         return count
+    def dfs(self,node,adjlist,visited):
+        if visited[node] is True:
+            return
+        visited[node] = True
+        for n in adjlist[node]:
+            if not visited[n]:
+                self.dfs(n,adjlist,visited)
