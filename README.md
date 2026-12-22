@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
 | [0496-next-greater-element-i](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0503-next-greater-element-ii) |
+| [0695-max-area-of-island](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0733-flood-fill) |
 | [0904-fruit-into-baskets](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0904-fruit-into-baskets) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0802-find-eventual-safe-states) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1971-find-if-path-exists-in-graph) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0210-course-schedule-ii) |
 | [0404-sum-of-left-leaves](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0404-sum-of-left-leaves) |
 | [0547-number-of-provinces](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0802-find-eventual-safe-states) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1971-find-if-path-exists-in-graph) |
@@ -190,11 +193,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/anujjakhotiya/Leetcode_py/tree/master/1672-richest-customer-wealth) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/anujjakhotiya/Leetcode_py/tree/master/3898-find-the-degree-of-each-vertex) |
