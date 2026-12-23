@@ -1,16 +1,14 @@
-class Solution(object):
-    def climbStairs(self, n):
-        """
-        :type n: int
-        :rtype: int
-        """
-        if n <= 2:
-            return n
-        
-        prev1, prev2 = 2, 1
-        for _ in range(3, n + 1):
-            curr = prev1 + prev2
-            prev2 = prev1
-            prev1 = curr
-            
-        return prev1
+class Solution:
+    def climbStairs(self, n: int) -> int:
+        dp = [-1]*(n+1)    
+        return self.calculate(n,dp)
+
+    def calculate(self,n, dp):
+        if n< 0 :
+            return 0
+        if n== 0:
+            return 1
+        if dp[n] != -1:
+            return dp[n]
+        dp[n] = self.calculate(n-1, dp)+ self.calculate(n-2,dp)
+        return dp[n]
