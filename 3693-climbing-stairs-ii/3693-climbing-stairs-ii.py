@@ -1,14 +1,17 @@
-class Solution(object):
-    def climbStairs(self, n, costs):
-        """
-        :type n: int
-        :type costs: List[int]
-        :rtype: int
-        """
-        dp0, dp1, dp2 = float('inf'), float('inf'), 0
-        
-        for cost in costs:
-            curr = cost + min(dp2 + 1,dp1 + 4,dp0 + 9 )
-            dp0, dp1, dp2 = dp1, dp2, curr
-            
-        return dp2
+class Solution:
+    def climbStairs(self, n: int, costs: List[int]) -> int:
+        dp=[-1]*(n+1)
+        return self.min_cost(n,costs,dp)
+        return res
+    def min_cost(self,m,costs,dp):
+        if m==0:
+            return 0
+        if dp[m]!=-1:
+            return dp[m]
+        ans=float('inf')
+        for jump in range(1,4):
+            if m-jump>=0:
+                cost=self.min_cost(m-jump,costs,dp)+costs[m-1]+jump**2
+                ans=min(ans,cost)
+        dp[m]=ans
+        return ans
