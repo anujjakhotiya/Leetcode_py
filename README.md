@@ -300,4 +300,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0802-find-eventual-safe-states) |
+## Database
+|  |
+| ------- |
+| [0596-classes-with-at-least-5-students](https://github.com/anujjakhotiya/Leetcode_py/tree/master/0596-classes-with-at-least-5-students) |
 <!---LeetCode Topics End-->
